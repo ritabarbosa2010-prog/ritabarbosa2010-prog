@@ -1,0 +1,10 @@
+echo "# ritabarbosa2010-prog" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/ritabarbosa2010-prog/ritabarbosa2010-prog.git
+ git push -u origin main
+git remote add origin https://github.com/ritabarbosa2010-prog/ritabarbosa2010-prog.git
+ git branch -M main 
+git push -u origin main
